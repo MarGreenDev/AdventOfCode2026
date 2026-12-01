@@ -22,7 +22,9 @@ results.sort(function (a, b) {
     return a[1] - b[1]
 });
 
+// const resultsReversed = results.reverse();
 
-const resultsReversed = results.reverse();
+// console.log("Result:" + resultsReversed[0][0] * resultsReversed[1][0] * resultsReversed[2][0]);
 
-console.log("Result:" + resultsReversed[0][0] * resultsReversed[1][0] * resultsReversed[2][0]);
+// console.log(results);
+console.log("Solution: " + results[0][0] * results[1][0] * results[2][0]);
